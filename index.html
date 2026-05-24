@@ -1,0 +1,2310 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JETOUR UK Market Entry Proposal</title>
+  <meta name="description" content="A premium, structured UK market entry proposal for Jetour through a dedicated distribution partnership, prepared by Gasan Eldarov." />
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+  
+  <!-- Tabler Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+  
+  <style>
+    /* Design System and Color Variables */
+    :root[data-theme="dark"] {
+      --bg: #0a0b0d;
+      --bg-card: #13161c;
+      --bg-card-hover: #1b1e26;
+      --text: #f3f4f6;
+      --text-muted: #9ca3af;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-hover: rgba(255, 255, 255, 0.15);
+      --accent-red: #c0392b;
+      --accent-red-hover: #a83226;
+      --accent-gold: #d4a373;
+      --accent-gold-rgb: 212, 163, 115;
+      --green: #2ecc71;
+      --shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+      --glass: rgba(19, 22, 28, 0.85);
+      --glass-border: rgba(255, 255, 255, 0.05);
+      --hero-overlay: linear-gradient(90deg, rgba(10, 11, 13, 0.95) 30%, rgba(10, 11, 13, 0.7) 60%, rgba(10, 11, 13, 0.2) 100%);
+    }
+
+    :root[data-theme="light"] {
+      --bg: #f5f6f8;
+      --bg-card: #ffffff;
+      --bg-card-hover: #f9fafb;
+      --text: #1f2937;
+      --text-muted: #6b7280;
+      --border: rgba(0, 0, 0, 0.08);
+      --border-hover: rgba(0, 0, 0, 0.15);
+      --accent-red: #c0392b;
+      --accent-red-hover: #a83226;
+      --accent-gold: #b8860b;
+      --accent-gold-rgb: 184, 134, 11;
+      --green: #27ae60;
+      --shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+      --glass: rgba(255, 255, 255, 0.9);
+      --glass-border: rgba(0, 0, 0, 0.04);
+      --hero-overlay: linear-gradient(90deg, rgba(245, 246, 248, 0.96) 30%, rgba(245, 246, 248, 0.75) 60%, rgba(245, 246, 248, 0.25) 100%);
+    }
+
+    /* Core Styles */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    html {
+      scroll-behavior: smooth;
+    }
+    
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      line-height: 1.6;
+      font-size: 15px;
+      transition: background 0.3s ease, color 0.3s ease;
+      overflow-x: hidden;
+    }
+    
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: all 0.2s ease;
+    }
+    
+    img {
+      max-width: 100%;
+      display: block;
+    }
+    
+    .serif {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+    
+    .container {
+      width: min(1200px, calc(100% - 48px));
+      margin: auto;
+    }
+    
+    .section {
+      padding: 100px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    
+    .section:last-of-type {
+      border-bottom: none;
+    }
+    
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent-red);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    
+    .eyebrow::before {
+      content: '';
+      width: 16px;
+      height: 1px;
+      background: var(--accent-red);
+      display: inline-block;
+    }
+    
+    h1, h2, h3, h4 {
+      font-family: 'Playfair Display', Georgia, serif;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    
+    h1 {
+      font-size: clamp(38px, 6vw, 68px);
+      margin-bottom: 24px;
+    }
+    
+    h2 {
+      font-size: clamp(28px, 4vw, 42px);
+      margin-bottom: 16px;
+    }
+    
+    h3 {
+      font-size: clamp(20px, 2.5vw, 28px);
+      margin-bottom: 12px;
+    }
+    
+    p {
+      margin-bottom: 16px;
+    }
+    
+    .lead {
+      font-size: 18px;
+      line-height: 1.7;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+    }
+    
+    .muted {
+      color: var(--text-muted);
+    }
+
+    /* Buttons & Badges */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 0 28px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 13.5px;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .btn.primary {
+      background: var(--accent-red);
+      color: #ffffff;
+      box-shadow: 0 8px 24px rgba(192, 57, 43, 0.2);
+    }
+    
+    .btn.primary:hover {
+      background: var(--accent-red-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(192, 57, 43, 0.35);
+    }
+    
+    .btn.secondary {
+      background: transparent;
+      color: var(--text);
+      border-color: var(--border);
+    }
+    
+    .btn.secondary:hover {
+      border-color: var(--text-muted);
+      background: rgba(255,255,255,0.03);
+      transform: translateY(-2px);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+    
+    .badge.success {
+      background: rgba(46, 204, 113, 0.15);
+      color: var(--green);
+      border: 1px solid rgba(46, 204, 113, 0.25);
+    }
+    
+    .badge.danger {
+      background: rgba(192, 57, 43, 0.15);
+      color: #e87c73;
+      border: 1px solid rgba(192, 57, 43, 0.25);
+    }
+    
+    .badge.info {
+      background: rgba(212, 163, 115, 0.15);
+      color: var(--accent-gold);
+      border: 1px solid rgba(212, 163, 115, 0.25);
+    }
+
+    .badge.gray {
+      background: rgba(156, 163, 175, 0.1);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    /* Live status badge */
+    .status-indicator {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(46, 204, 113, 0.12);
+      border: 1px solid rgba(46, 204, 113, 0.25);
+      color: var(--green);
+      padding: 6px 12px;
+      border-radius: 99px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      margin-bottom: 20px;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--green);
+      border-radius: 50%;
+      animation: pulse 1.8s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(0.9); opacity: 0.6; }
+      50% { transform: scale(1.1); opacity: 1; box-shadow: 0 0 8px var(--green); }
+      100% { transform: scale(0.9); opacity: 0.6; }
+    }
+
+    /* Navigation Header */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 max(24px, calc((100vw - 1200px) / 2));
+      background: var(--glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--glass-border);
+      transition: background 0.3s, border-bottom 0.3s;
+    }
+    
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 900;
+      font-size: 18px;
+      letter-spacing: 0.1em;
+    }
+    
+    .brand-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 6px;
+      background: var(--accent-red);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      font-size: 16px;
+    }
+    
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+    
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 0.05em;
+    }
+    
+    .nav-links a {
+      color: var(--text-muted);
+    }
+    
+    .nav-links a:hover {
+      color: var(--text);
+    }
+    
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    
+    .theme-toggle {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text);
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      font-size: 16px;
+      transition: all 0.2s;
+    }
+    
+    .theme-toggle:hover {
+      border-color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .nav-btn {
+      padding: 8px 18px;
+      font-size: 12px;
+      min-height: auto;
+      border-radius: 4px;
+      background: var(--accent-red);
+      color: white;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .nav-btn:hover {
+      background: var(--accent-red-hover);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      min-height: calc(100vh - 68px);
+      display: flex;
+      align-items: center;
+      padding: 80px 0;
+      background: #0d0e11;
+      color: #ffffff;
+      overflow: hidden;
+    }
+    
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: var(--hero-overlay), url('https://jetourglobal.com/new-static/images/vehicles/image/T2.png') center/cover no-repeat;
+      transition: background 0.3s;
+      z-index: 1;
+    }
+    
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 64px;
+      align-items: center;
+    }
+    
+    .hero-content {
+      max-width: 680px;
+    }
+    
+    .hero h1 span {
+      color: var(--accent-red);
+    }
+    
+    .hero .eyebrow {
+      color: var(--accent-gold);
+    }
+    
+    .hero .eyebrow::before {
+      background: var(--accent-gold);
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+    
+    .hero-card {
+      background: rgba(19, 22, 28, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+      border-radius: 12px;
+      padding: 36px;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      color: #ffffff;
+      transition: transform 0.3s;
+    }
+    
+    .hero-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .hero-card .eyebrow {
+      color: var(--accent-gold);
+      margin-bottom: 8px;
+    }
+    .hero-card .eyebrow::before {
+      background: var(--accent-gold);
+    }
+    
+    .hero-card h2 {
+      font-size: 32px;
+      margin-bottom: 4px;
+      color: #ffffff;
+    }
+    
+    .hero-card-role {
+      font-size: 12px;
+      color: var(--accent-gold);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 24px;
+    }
+    
+    .hero-card .divider {
+      height: 1px;
+      background: rgba(255, 255, 255, 0.1);
+      margin: 20px 0;
+    }
+    
+    .hero-card .quote {
+      font-size: 18px;
+      font-style: italic;
+      color: rgba(255, 255, 255, 0.9);
+      line-height: 1.4;
+      font-weight: 500;
+    }
+
+    /* Stats Bar */
+    .stats-bar {
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      padding: 40px 0;
+    }
+    
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 30px;
+    }
+    
+    .stat-card {
+      border-left: 1px solid var(--border);
+      padding-left: 24px;
+      transition: border-color 0.3s;
+    }
+    
+    .stat-card:first-child {
+      border-left: none;
+      padding-left: 0;
+    }
+    
+    .stat-number {
+      font-size: clamp(28px, 4vw, 42px);
+      font-weight: 900;
+      color: var(--accent-red);
+      line-height: 1;
+      letter-spacing: -0.04em;
+    }
+    
+    .stat-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 6px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    /* Grid Layouts */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 64px;
+      align-items: start;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: var(--shadow);
+      transition: all 0.3s ease;
+    }
+    
+    .card:hover {
+      border-color: var(--border-hover);
+      transform: translateY(-4px);
+    }
+
+    /* Segment Gap & Price Banner */
+    .gap-banner {
+      display: grid;
+      grid-template-columns: 1fr 340px;
+      gap: 40px;
+      align-items: center;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 40px;
+      margin-top: 48px;
+      box-shadow: var(--shadow);
+    }
+    
+    .gap-price-box {
+      background: linear-gradient(135deg, var(--accent-red) 0%, #1a0806 100%);
+      color: #ffffff;
+      padding: 36px;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(192, 57, 43, 0.15);
+    }
+    
+    .gap-price-box span {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: rgba(255, 255, 255, 0.7);
+      font-weight: 800;
+    }
+    
+    .gap-price-box strong {
+      display: block;
+      font-size: 42px;
+      font-weight: 900;
+      color: var(--accent-gold);
+      margin: 10px 0;
+      letter-spacing: -0.05em;
+      line-height: 1;
+    }
+    
+    .gap-price-box p {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 0;
+      font-weight: 600;
+    }
+
+    /* Competitor Table */
+    .table-container {
+      width: 100%;
+      overflow-x: auto;
+      margin-top: 40px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--bg-card);
+    }
+    
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 14px;
+    }
+    
+    th {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--text-muted);
+      padding: 18px 24px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(0,0,0,0.02);
+    }
+    
+    td {
+      padding: 18px 24px;
+      border-bottom: 1px solid var(--border);
+      color: var(--text-muted);
+    }
+    
+    tr:last-child td {
+      border-bottom: none;
+    }
+    
+    tr.highlight {
+      background: rgba(192, 57, 43, 0.03);
+    }
+    
+    tr.highlight td {
+      color: var(--text);
+      font-weight: 600;
+    }
+    
+    tr.highlight td:first-child {
+      color: var(--accent-red);
+      font-weight: 800;
+    }
+
+    /* Credentials Info Grid */
+    .cred-list {
+      display: grid;
+      gap: 12px;
+    }
+    
+    .cred-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      padding: 16px 24px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    
+    .cred-key {
+      color: var(--text-muted);
+      font-weight: 700;
+      font-size: 13.5px;
+    }
+    
+    .cred-val {
+      font-weight: 800;
+      text-align: right;
+    }
+
+    /* Interactive Model Showcase */
+    .showcase-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+    
+    .showcase-tab {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 14px 28px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 0.05em;
+      transition: all 0.2s;
+    }
+    
+    .showcase-tab:hover {
+      border-color: var(--text-muted);
+    }
+    
+    .showcase-tab.active {
+      background: var(--accent-red);
+      color: #ffffff;
+      border-color: var(--accent-red);
+      box-shadow: 0 8px 20px rgba(192, 57, 43, 0.15);
+    }
+    
+    .showcase-content {
+      display: none;
+      animation: fadeIn 0.4s ease;
+    }
+    
+    .showcase-content.active {
+      display: block;
+    }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    .model-detail-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 40px;
+      box-shadow: var(--shadow);
+    }
+    
+    .model-img-container {
+      position: relative;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #111;
+      height: 380px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    }
+    
+    .model-img-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    
+    .model-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(0deg, rgba(0,0,0,0.6) 0%, transparent 60%);
+    }
+    
+    .model-badge-top {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      z-index: 2;
+    }
+    
+    .model-specs {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 24px;
+    }
+    
+    .model-spec-row {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+      font-size: 13.5px;
+    }
+    
+    .model-spec-key {
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+    
+    .model-spec-val {
+      font-weight: 800;
+    }
+
+    /* Timeline Roadmap */
+    .timeline {
+      position: relative;
+      margin-top: 48px;
+      padding-left: 32px;
+    }
+    
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 6px;
+      top: 8px;
+      bottom: 8px;
+      width: 1px;
+      background: var(--border);
+    }
+    
+    .timeline-item {
+      position: relative;
+      margin-bottom: 32px;
+      cursor: pointer;
+    }
+    
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+    
+    .timeline-dot {
+      position: absolute;
+      left: -32px;
+      top: 6px;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: var(--bg);
+      border: 3px solid var(--accent-red);
+      transition: all 0.3s;
+      z-index: 2;
+    }
+    
+    .timeline-item:hover .timeline-dot,
+    .timeline-item.active .timeline-dot {
+      background: var(--accent-red);
+      box-shadow: 0 0 10px var(--accent-red);
+    }
+    
+    .timeline-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 24px 28px;
+      box-shadow: var(--shadow);
+      transition: all 0.25s;
+    }
+    
+    .timeline-card:hover {
+      border-color: var(--border-hover);
+    }
+    
+    .timeline-phase {
+      font-size: 10px;
+      font-weight: 800;
+      color: var(--accent-red);
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      margin-bottom: 4px;
+    }
+    
+    .timeline-title {
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+    
+    .timeline-content {
+      color: var(--text-muted);
+      font-size: 14px;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s cubic-bezier(0, 1, 0, 1), margin 0.3s;
+    }
+
+    .timeline-item.active .timeline-content {
+      max-height: 500px;
+      margin-top: 12px;
+      transition: max-height 0.3s cubic-bezier(1, 0, 1, 0);
+    }
+
+    .timeline-toggle-icon {
+      float: right;
+      font-size: 18px;
+      color: var(--text-muted);
+      transition: transform 0.2s;
+    }
+
+    .timeline-item.active .timeline-toggle-icon {
+      transform: rotate(180deg);
+      color: var(--text);
+    }
+
+    .timeline-bullets {
+      margin-top: 10px;
+      padding-left: 20px;
+    }
+
+    .timeline-bullets li {
+      margin-bottom: 6px;
+    }
+
+    /* Interactive Calculator */
+    .calc-container {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 40px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 48px;
+      align-items: center;
+      margin-top: 40px;
+    }
+    
+    .calc-inputs {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    
+    .slider-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    
+    .slider-label {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 800;
+      font-size: 14px;
+    }
+    
+    .slider-label span:last-child {
+      color: var(--accent-red);
+      font-size: 18px;
+    }
+    
+    input[type="range"] {
+      -webkit-appearance: none;
+      width: 100%;
+      height: 6px;
+      background: var(--border);
+      border-radius: 3px;
+      outline: none;
+    }
+    
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--accent-red);
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(192, 57, 43, 0.3);
+      transition: transform 0.1s;
+    }
+    
+    input[type="range"]::-webkit-slider-thumb:hover {
+      transform: scale(1.15);
+    }
+    
+    .calc-outputs {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    
+    .calc-output-row {
+      background: rgba(0,0,0,0.02);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: all 0.3s;
+    }
+    
+    .calc-output-row.featured {
+      border-color: var(--accent-red);
+      background: rgba(192, 57, 43, 0.02);
+    }
+    
+    .calc-output-label {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+    
+    .calc-output-label span {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      margin-top: 2px;
+    }
+    
+    .calc-output-val {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 24px;
+      font-weight: 900;
+      color: var(--text);
+    }
+
+    .calc-output-row.featured .calc-output-val {
+      color: var(--accent-red);
+      font-size: 28px;
+    }
+
+    /* Risk Filter & Matrix */
+    .risk-filters {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 32px;
+      flex-wrap: wrap;
+    }
+    
+    .risk-filter-btn {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 10px 20px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      transition: all 0.2s;
+    }
+    
+    .risk-filter-btn:hover {
+      border-color: var(--text-muted);
+    }
+    
+    .risk-filter-btn.active {
+      background: var(--text);
+      color: var(--bg);
+      border-color: var(--text);
+    }
+    
+    .risk-grid-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    
+    .risk-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      transition: all 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .risk-card:hover {
+      border-color: var(--accent-gold);
+    }
+    
+    .risk-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .risk-card-title {
+      font-size: 16px;
+      font-weight: 800;
+      line-height: 1.3;
+    }
+    
+    .risk-card-desc {
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+    
+    .risk-card-mitigation {
+      font-size: 13px;
+      border-top: 1px dashed var(--border);
+      padding-top: 12px;
+      margin-top: auto;
+      color: var(--text);
+      display: none;
+      animation: fadeIn 0.3s;
+    }
+
+    .risk-card.expanded .risk-card-mitigation {
+      display: block;
+    }
+
+    .risk-expand-indicator {
+      position: absolute;
+      bottom: 12px;
+      right: 16px;
+      font-size: 10px;
+      text-transform: uppercase;
+      font-weight: 800;
+      color: var(--accent-gold);
+      letter-spacing: 0.05em;
+    }
+
+    /* Founder Partner Profile Card */
+    .partner-profile {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 40px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+    
+    .avatar-large {
+      width: 88px;
+      height: 88px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--accent-red) 0%, #1a0806 100%);
+      color: #ffffff;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 32px;
+      font-weight: 900;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+    
+    .partner-details h3 {
+      font-size: 26px;
+      margin-bottom: 2px;
+    }
+    
+    .partner-role {
+      font-size: 12px;
+      color: var(--accent-red);
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 18px;
+    }
+    
+    .partner-bio {
+      font-size: 14.5px;
+      color: var(--text-muted);
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+    
+    .tag-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+    
+    .tag {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      background: rgba(0,0,0,0.01);
+    }
+    
+    .partner-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    
+    .partner-link {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--accent-red);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    
+    .partner-link:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* Email Outreach Builder */
+    .email-builder {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 40px;
+      box-shadow: var(--shadow);
+      margin-top: 40px;
+    }
+    
+    .email-form {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    
+    .form-group label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+    }
+    
+    .form-group input, .form-group select {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 10px 14px;
+      border-radius: 6px;
+      outline: none;
+      font-family: inherit;
+      font-size: 13.5px;
+      transition: border-color 0.2s;
+    }
+    
+    .form-group input:focus, .form-group select:focus {
+      border-color: var(--text-muted);
+    }
+    
+    .email-preview-container {
+      position: relative;
+    }
+    
+    .email-preview {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 30px;
+      font-family: monospace;
+      font-size: 13px;
+      color: var(--text-muted);
+      white-space: pre-wrap;
+      max-height: 380px;
+      overflow-y: auto;
+      line-height: 1.6;
+    }
+    
+    .email-preview span.highlight {
+      color: var(--text);
+      font-weight: bold;
+    }
+    
+    .email-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--text);
+      color: var(--bg);
+      padding: 12px 24px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 13px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+      z-index: 1000;
+      transform: translateY(100px);
+      opacity: 0;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    /* Red Callout Box */
+    .callout-box {
+      background: linear-gradient(135deg, var(--accent-red) 0%, #1a0806 100%);
+      color: #ffffff;
+      border-radius: 12px;
+      padding: 56px;
+      text-align: center;
+      box-shadow: 0 25px 50px rgba(192, 57, 43, 0.2);
+    }
+    
+    .callout-box h2 {
+      color: #ffffff;
+      font-size: 36px;
+      margin-bottom: 12px;
+    }
+    
+    .callout-box p {
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 16px;
+      max-width: 600px;
+      margin: 0 auto 30px;
+      font-weight: 500;
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--bg-card);
+      border-top: 1px solid var(--border);
+      padding: 60px 0;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 32px;
+    }
+    
+    .footer-text {
+      max-width: 600px;
+    }
+    
+    .footer-text strong {
+      display: block;
+      color: var(--text);
+      font-size: 15px;
+      margin-bottom: 6px;
+      letter-spacing: 0.05em;
+    }
+
+    .footer-back-to-top {
+      font-weight: 700;
+      color: var(--accent-red);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .footer-back-to-top:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive Queries */
+    @media (max-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 40px;
+      }
+      .grid-2 {
+        grid-template-columns: 1fr;
+        gap: 48px;
+      }
+      .calc-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+    }
+    
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+      }
+      .hero {
+        padding: 40px 0;
+      }
+      .stats-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+      .stat-card {
+        border-left: none;
+        border-bottom: 1px solid var(--border);
+        padding-left: 0;
+        padding-bottom: 16px;
+      }
+      .stat-card:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+      }
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+      .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .gap-banner {
+        grid-template-columns: 1fr;
+      }
+      .model-detail-grid {
+        grid-template-columns: 1fr;
+      }
+      .model-img-container {
+        height: 280px;
+      }
+      .partner-profile {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        text-align: center;
+      }
+      .avatar-large {
+        margin: 0 auto;
+      }
+      .tag-container {
+        justify-content: center;
+      }
+      .partner-links {
+        justify-content: center;
+      }
+      .email-form {
+        grid-template-columns: 1fr;
+      }
+      .footer-grid {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .stats-grid {
+        grid-template-columns: 1fr;
+      }
+      .grid-4 {
+        grid-template-columns: 1fr;
+      }
+      .section {
+        padding: 60px 0;
+      }
+      .callout-box {
+        padding: 36px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="header">
+    <a class="brand" href="#top">
+      <span class="brand-mark">J</span>
+      <span>JETOUR UK</span>
+    </a>
+    <nav class="nav">
+      <div class="nav-links">
+        <a href="#opportunity">Opportunity</a>
+        <a href="#models">Models</a>
+        <a href="#partner">Partner</a>
+        <a href="#commercials">Commercials</a>
+        <a href="#risks">Risks</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggleBtn" aria-label="Toggle theme">
+          <i class="ti ti-sun" id="themeToggleIcon"></i>
+        </button>
+        <a class="btn nav-btn" href="#next">Next Steps</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-indicator">
+            <span class="status-dot"></span>
+            <span>LIVE STATUS: MARKET ENTRY INITIATED</span>
+          </div>
+          <p class="eyebrow">United Kingdom Market Entry Proposal · May 2026</p>
+          <h1>Secure Jetour's UK entry before the <span>rugged hybrid SUV</span> window closes.</h1>
+          <p class="lead">A low-risk distribution partnership proposal targeting the UK right-hand-drive market, leveraging a proven local operator, active commercial fleet channels, and direct dealer access.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#opportunity">Explore the Opportunity <i class="ti ti-arrow-right"></i></a>
+            <a class="btn secondary" href="#commercials">Commercial Model</a>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <p class="eyebrow">Prepared by</p>
+          <h2>Gasan Eldarov</h2>
+          <div class="hero-card-role">Proposed Exclusive Distribution Partner</div>
+          <p class="muted">London-based entrepreneur & fleet operator aligning local market access with Chery Group's global scale.</p>
+          <div class="divider"></div>
+          <p class="quote">“The UK represents Europe’s most valuable right-hand-drive opportunity. The segment is open; speed is the only barrier.”</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="stats-bar">
+      <div class="container stats-grid">
+        <div class="stat-card">
+          <div class="stat-number">£45B+</div>
+          <div class="stat-label">UK Car Market Value</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">~10%</div>
+          <div class="stat-label">Chinese Share Context</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">0</div>
+          <div class="stat-label">Jetour Presence Today</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">800k+</div>
+          <div class="stat-label">Global Sales Target</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">RHD</div>
+          <div class="stat-label">Vehicles Factory Ready</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Market Opportunity -->
+    <section id="opportunity" class="section">
+      <div class="container">
+        <div class="grid-2">
+          <div>
+            <p class="eyebrow">Market opportunity</p>
+            <h2>Why the UK. Why Jetour. Why Now.</h2>
+            <p class="lead">The UK is one of Europe's largest car markets. With consumer trust in Chinese brands firmly established by MG and BYD, the timing is perfect for a brand with a unique signature.</p>
+            <p class="muted">Jetour's GaIa architecture, advanced hybrid drivetrains, and rugged designs provide a distinct competitive edge. Rather than competing in the saturated generic EV space, Jetour can dominate the untapped adventure hybrid niche.</p>
+          </div>
+          <div class="grid-2-aside">
+            <div class="card" style="margin-bottom: 20px;">
+              <h3 style="font-size: 20px; display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
+                <i class="ti ti-shield-check" style="color: var(--accent-red); font-size: 24px;"></i>
+                Proven Entry Blueprint
+              </h3>
+              <p class="muted" style="font-size: 13.5px; margin-bottom: 0;">Jetour's successful launch in Poland (November 2025) via a local independent importer confirms that a distribution partnership model is the fastest, lowest-overhead method to capture European market share.</p>
+            </div>
+            <div class="card">
+              <h3 style="font-size: 20px; display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
+                <i class="ti ti-lock" style="color: var(--accent-red); font-size: 24px;"></i>
+                Homologation Advantage
+              </h3>
+              <p class="muted" style="font-size: 13.5px; margin-bottom: 0;">While UK Type Approval (UKTA) creates a structural barrier post-Brexit, it rewards early action. Leveraging Jetour's existing European homologation materials minimizes friction and time-to-market.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gap-banner">
+          <div>
+            <p class="eyebrow" style="color: var(--accent-gold);">The Segment Gap</p>
+            <h3 style="margin-bottom: 12px;">No competitor owns the accessible rugged hybrid SUV space.</h3>
+            <p class="muted" style="margin-bottom: 0;">The Land Rover Defender owns the emotional segment but starts above £45k. By positioning Jetour's rugged hybrid assets in the £24k - £38k bracket, we bypass generic competition and target a highly responsive segment of outdoor lifestyle and family buyers.</p>
+          </div>
+          <div class="gap-price-box">
+            <span>Estimated UK Range</span>
+            <strong>£24k – £38k</strong>
+            <p>Target Adventure Segments</p>
+          </div>
+        </div>
+
+        <!-- Competitor Analysis Table -->
+        <h3 style="margin-top: 56px; margin-bottom: 16px; font-size: 24px;">Competitive Landscape Summary</h3>
+        <p class="muted">A comparison of major Chinese entrants shows why Jetour occupies an uncontested position:</p>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Brand</th>
+                <th>UK Status</th>
+                <th>Price Range</th>
+                <th>Segment Position & Gap</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>MG</td>
+                <td><span class="badge success">Established</span></td>
+                <td>£18k – £38k</td>
+                <td>Dominates entry-level EV/ICE, but lacks rugged off-road or adventure positioning.</td>
+              </tr>
+              <tr>
+                <td>BYD</td>
+                <td><span class="badge success">Established</span></td>
+                <td>£19k – £47k</td>
+                <td>Strong EV line-up, but lacks hybrid SUVs below £35k.</td>
+              </tr>
+              <tr>
+                <td>Omoda / Jaecoo</td>
+                <td><span class="badge info">Growing</span></td>
+                <td>£23k – £35k</td>
+                <td>Sleek crossovers, but has no dedicated rugged 4x4 or lifestyle adventure focus.</td>
+              </tr>
+              <tr>
+                <td>Leapmotor</td>
+                <td><span class="badge gray">New</span></td>
+                <td>£16k – £35k</td>
+                <td>Stellantis-backed compact EV range, no off-road capability.</td>
+              </tr>
+              <tr class="highlight">
+                <td>JETOUR</td>
+                <td><span class="badge danger">Not Yet</span></td>
+                <td>TBD (Proposed)</td>
+                <td>All rugged adventure and accessible hybrid SUV segments remain fully open.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Credentials -->
+    <section class="section">
+      <div class="container grid-2">
+        <div>
+          <p class="eyebrow">Brand Credentials</p>
+          <h2>Scale & Technology</h2>
+          <p class="lead">Backed by Chery Holding Group, one of China's premier automotive conglomerates, Jetour is built on high-performance scale and advanced engineering.</p>
+          <p class="muted">Launched as an independent lifestyle brand, Jetour has recorded rapid global growth across 91 countries. The introduction of RHD production for core SUV assets creates the immediate technical path for a UK launch.</p>
+        </div>
+        <div class="cred-list">
+          <div class="cred-item">
+            <span class="cred-key">Parent Organization</span>
+            <span class="cred-val">Chery Holding Group</span>
+          </div>
+          <div class="cred-item">
+            <span class="cred-key">2025 Global Sales</span>
+            <span class="cred-val">622,590 Vehicles</span>
+          </div>
+          <div class="cred-item">
+            <span class="cred-key">2026 Sales Target</span>
+            <span class="cred-val">800,000+ Vehicles</span>
+          </div>
+          <div class="cred-item">
+            <span class="cred-key">RHD Availability</span>
+            <span class="cred-val">Ready (Dashing & T2)</span>
+          </div>
+          <div class="cred-item">
+            <span class="cred-key">Key Technologies</span>
+            <span class="cred-val">GAIA Hybrid Architecture, Euro NCAP prep</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Launch Models Showcase -->
+    <section id="models" class="section">
+      <div class="container">
+        <div style="text-align: center; max-width: 700px; margin: 0 auto 50px;">
+          <p class="eyebrow" style="justify-content: center; margin-bottom: 16px;">The Product Case</p>
+          <h2>Recommended Launch Models</h2>
+          <p class="lead" style="margin-bottom: 0;">A phased portfolio focusing on volume, brand identity, and segment expansion—all optimized for Right-Hand-Drive.</p>
+        </div>
+
+        <div class="showcase-tabs">
+          <button class="showcase-tab active" onclick="switchModel('dashing', this)">Jetour Dashing</button>
+          <button class="showcase-tab" onclick="switchModel('t2', this)">Jetour Shanhai T2</button>
+          <button class="showcase-tab" onclick="switchModel('x70', this)">Jetour X70 Plus</button>
+        </div>
+
+        <!-- Model Content: Dashing -->
+        <div id="model-dashing" class="showcase-content active">
+          <div class="model-detail-grid">
+            <div class="model-img-container">
+              <span class="badge danger model-badge-top">Phase 1: Volume Leader</span>
+              <img src="https://jetourglobal.com/new-static/images/vehicles/image/dashing.png" alt="Jetour Dashing SUV" onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/2023_Jetour_Dashing_1.5T_DCT_Flagship_%28China%29%2C_front_8.8.22.jpg/960px-2023_Jetour_Dashing_1.5T_DCT_Flagship_%28China%29%2C_front_8.8.22.jpg'">
+              <div class="model-overlay"></div>
+            </div>
+            <div>
+              <h3>Jetour Dashing</h3>
+              <p class="lead" style="color: var(--accent-gold); font-size: 16px; margin-bottom: 12px;">Active, Sporty, Accessible Compact SUV</p>
+              <p class="muted">The Dashing serves as our volume driver. Its striking visual profile, sports-car styling, and feature-rich interior will appeal directly to tech-forward urban buyers, driving early franchise momentum and dealer showroom footfall.</p>
+              <div class="model-specs">
+                <div class="model-spec-row">
+                  <span class="model-spec-key">Est. UK Price</span>
+                  <span class="model-spec-val">£24,000 – £28,000</span>
+                </div>
+                <div class="model-spec-row">
+                  <span class="model-spec-key">Engine / Drivetrain</span>
+                  <span class="model-spec-val">1.5T / 1.6T Petrol</span>
+                </div>
+                <div class="model-spec-row">
+                  <span class="model-spec-key">RHD Status</span>
+                  <span class="model-spec-val">Production Commenced (2024)</span>
+                </div>
+                <div class="model-spec-row">
+                  <span class="model-spec-key">Primary UK Rivals</span>
+                  <span class="model-spec-val">MG ZS, Dacia Duster, Kia Sportage</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Model Content: T2 -->
+        <div id="model-t2" class="showcase-content">
+          <div class="model-detail-grid">
+            <div class="model-img-container">
+              <span class="badge danger model-badge-top">Hero Launch Model</span>
+              <img src="https://jetourglobal.com/new-static/images/vehicles/image/T2.png" alt="Jetour T2 Adventure SUV" onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/2024_Jetour_T2_2.0T_4WD_Flagship_%28China%29%2C_front_8.21.24.jpg/960px-2024_Jetour_T2_2.0T_4WD_Flagship_%28China%29%2C_front_8.21.24.jpg'">
+              <div class="model-overlay"></div>
+            </div>
+            <div>
+              <h3>Jetour Shanhai T2 / T2 i-DM</h3>
+              <p class="lead" style="color: var(--accent-gold); font-size: 16px; margin-bottom: 12px;">Rugged Hybrid Adventure SUV</p>
+              <p class="muted">The flagship identity of Jetour in the UK. Combining a bold boxy profile with massive road presence, credible off-road geometry, and advanced hybrid efficiency. This is the Land Rover Defender alternative at less than half the price.</p>
+              <div class="model-specs">
+                <div class="model-spec-row">
+                  <span class="model-spec-key">Est. UK Price</span>
+                  <span class="model-spec-val">£32,000 – £38,000</span>
+                </div>
+                <div class="model-spec-row">
+                  <span class="model-spec-key">Engine / Drivetrain</span>
+                  <span class="model-spec-val">1.5T PHEV (i-DM) / 2.0T AWD</span>
+                </div>
+                <div class="model-spec-row">
+                  <span class="model-spec-key">RHD Status</span>
+                  <span class="model-spec-val">Production Commenced (2024)</span>
+                </div>
+                <div class="model-spec-row">
+                  <span class="model-spec-key">Primary UK Rivals</span>
+                  <span class="model-spec-val">Land Rover Defender, Jaecoo 7, Jeep Wrangler</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Model Content: X70 -->
+        <div id="model-x70" class="showcase-content">
+          <div class="model-detail-grid">
+            <div class="model-img-container">
+              <span class="badge danger model-badge-top">Phase 2: Family Expansion</span>
+              <img src="https://jetourglobal.com/new-static/images/vehicles/image/x70Plus.png" alt="Jetour X70 Plus family SUV" onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/2022_Jetour_X70_Plus_1.5T_DCT_Elite_%28China%29%2C_front_8.14.22.jpg/960px-2022_Jetour_X70_Plus_1.5T_DCT_Elite_%28China%29%2C_front_8.14.22.jpg'">
+              <div class="model-overlay"></div>
+            </div>
+            <div>
+              <h3>Jetour X70 Plus</h3>
+              <p class="lead" style="color: var(--accent-gold); font-size: 16px; margin-bottom: 12px;">Premium 7-Seat Family & Fleet SUV</p>
+              <p class="muted">Launching in Year 2 to expand brand footprint into the highly competitive multi-seat family segment. Features massive cabin space, luxury seating configurations, and a strong value-for-money layout that appeals directly to fleet buyers.</p>
+              <div class="model-specs">
+                <div class="model-spec-row">
+                  <span class="model-spec-key">Est. UK Price</span>
+                  <span class="model-spec-val">£28,000 – £33,000</span>
+                </div>
+                <div class="model-spec-row">
+                  <span class="model-spec-key">Engine / Drivetrain</span>
+                  <span class="model-spec-val">1.5T / 1.6T Petrol</span>
+                </div>
+                <div class="model-spec-row">
+                  <span class="model-spec-key">RHD Status</span>
+                  <span class="model-spec-val">Year 2 Release Pipeline</span>
+                </div>
+                <div class="model-spec-row">
+                  <span class="model-spec-key">Primary UK Rivals</span>
+                  <span class="model-spec-val">Kia Sorento, Hyundai Santa Fe, Haval H6</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Partner Bio Section -->
+    <section id="partner" class="section">
+      <div class="container">
+        <div style="max-width: 700px; margin-bottom: 50px;">
+          <p class="eyebrow">The Partner Proposal</p>
+          <h2>Why This Partnership Works for Jetour</h2>
+          <p class="lead">Unlike large dealer groups that split priorities across twenty brands, this is a dedicated, aligned founder partnership focusing on Jetour's success.</p>
+        </div>
+
+        <div class="partner-profile">
+          <div class="avatar-large">GE</div>
+          <div class="partner-details">
+            <h3>Gasan Eldarov</h3>
+            <p class="partner-role">Founder & Operator · London, UK</p>
+            <p class="partner-bio">London-based entrepreneur with a track record of building operating businesses in the UK. Active commercial fleet operator (Sputnik Delivery Ltd) with direct relationships in commercial logistics—representing Jetour's fastest route to volume sales. Deep knowledge of UK automotive framework, regulatory channels, and China-Britain trade organizations.</p>
+            
+            <div class="tag-container">
+              <span class="tag">Dentalscaner</span>
+              <span class="tag">Sputnik Delivery Ltd (Active Fleet)</span>
+              <span class="tag">Hivemind Tech Ventures</span>
+              <span class="tag">CBBC Network Member</span>
+            </div>
+
+            <div class="partner-links">
+              <a class="partner-link" href="https://www.linkedin.com/in/gasan-eldarov-b0287339" target="_blank">
+                <i class="ti ti-brand-linkedin"></i> LinkedIn Profile
+              </a>
+              <a class="partner-link" href="https://dentalscaner.co.uk" target="_blank">
+                <i class="ti ti-external-link"></i> dentalscaner.co.uk
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-3" style="margin-top: 32px;">
+          <div class="card">
+            <h4 style="margin-bottom: 10px; display: flex; align-items: center; gap: 8px;">
+              <i class="ti ti-map-pin-filled" style="color: var(--accent-red)"></i> London Base
+            </h4>
+            <p class="muted" style="font-size: 13.5px; margin-bottom: 0;">Ground-level operator intelligence in the core consumer hub of the UK, vital for pricing strategies and marketing feedback.</p>
+          </div>
+          <div class="card">
+            <h4 style="margin-bottom: 10px; display: flex; align-items: center; gap: 8px;">
+              <i class="ti ti-truck" style="color: var(--accent-red)"></i> Fleet Injection
+            </h4>
+            <p class="muted" style="font-size: 13.5px; margin-bottom: 0;">Leveraging an active fleet network to inject initial volume. Fleet sales can represent 40-60% of early-stage Chinese brand volume in the UK.</p>
+          </div>
+          <div class="card">
+            <h4 style="margin-bottom: 10px; display: flex; align-items: center; gap: 8px;">
+              <i class="ti ti-scale" style="color: var(--accent-red)"></i> Clean Incentives
+            </h4>
+            <p class="muted" style="font-size: 13.5px; margin-bottom: 0;">No high corporate overhead or request for distributor salaries. Financial returns are linked exclusively to units imported and sold.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Commercial Calculator -->
+    <section id="commercials" class="section">
+      <div class="container">
+        <div style="max-width: 700px; margin-bottom: 40px;">
+          <p class="eyebrow">Commercials</p>
+          <h2>Interactive Projections</h2>
+          <p class="lead">Distributor economics are structured around ex-factory supply margins. Adjust the slider to model Year 1 financial projections based on active dealer points and fleet sales.</p>
+        </div>
+
+        <div class="calc-container">
+          <div class="calc-inputs">
+            <div class="slider-wrap">
+              <div class="slider-label">
+                <span>Projected Year 1 Sales (Units)</span>
+                <span id="sliderValDisplay">600</span>
+              </div>
+              <input type="range" id="unitSlider" min="100" max="1500" step="50" value="600">
+            </div>
+            <div>
+              <h4 style="margin-bottom: 10px; font-size: 16px;">Scenario Modeling Context</h4>
+              <p class="muted" style="font-size: 13.5px;">
+                <strong>100 – 300 units (Conservative)</strong>: 10 regional dealer points, no commercial fleet sales.<br>
+                <strong>300 – 800 units (Base Case)</strong>: 15–20 dealer points, basic commercial fleet deployment.<br>
+                <strong>800 – 1,500 units (Optimistic)</strong>: 30 dealer points, dedicated corporate fleet contract.
+              </p>
+            </div>
+          </div>
+          <div class="calc-outputs">
+            <div class="calc-output-row">
+              <div class="calc-output-label">
+                Wholesale Market Value
+                <span>Ex-factory vehicle target of £30k</span>
+              </div>
+              <div class="calc-output-val" id="wholesaleVal">£18,000,000</div>
+            </div>
+            <div class="calc-output-row featured">
+              <div class="calc-output-label">
+                Distributor Gross Margin (8% – 12%)
+                <span>Proposed revenue split range</span>
+              </div>
+              <div class="calc-output-val" id="distMarginVal">£1.44M – £2.16M</div>
+            </div>
+            <div class="calc-output-row">
+              <div class="calc-output-label">
+                Dealer Franchise Margin (Avg 4%)
+                <span>Calculated retail partner commission</span>
+              </div>
+              <div class="calc-output-val" id="dealerMarginVal">£720,000</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Phased Timeline Roadmap -->
+    <section id="roadmap" class="section">
+      <div class="container grid-2">
+        <div>
+          <p class="eyebrow">Go-To-Market</p>
+          <h2>12-Month Entry Roadmap</h2>
+          <p class="lead">A structured, low-risk sequence designed to mirror Chery's entry parameters in other European contexts.</p>
+          <p class="muted">Click on any phase to view specific tasks, milestones, and implementation deliverables required for success.</p>
+          
+          <div class="card" style="margin-top: 30px;">
+            <h4 style="margin-bottom: 12px; font-size: 18px;"><i class="ti ti-target-arrow" style="color: var(--accent-red)"></i> Key Phase 1 Focus</h4>
+            <p class="muted" style="font-size: 13.5px; margin-bottom: 0;">Securing the Letter of Intent (LOI) to initiate UK Type Approval (UKTA) calculations. This acts as the structural blocker before dealer networks are formally approached.</p>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <!-- Item 1 -->
+          <div class="timeline-item active" onclick="toggleTimeline(this)">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-phase">Phase 1 · Months 1–3</span>
+              <div class="timeline-title">
+                Partnership & Legal Establishment
+                <i class="ti ti-chevron-down timeline-toggle-icon"></i>
+              </div>
+              <div class="timeline-content">
+                <p>Register legal distribution entity, set up CBBC formal liaison, and initiate UK Type Approval consultant path.</p>
+                <ul class="timeline-bullets">
+                  <li><strong>LOI Alignment</strong>: Exclusivity and initial model parameters.</li>
+                  <li><strong>UKTA Launch</strong>: Detail homologation paths using Poland documents.</li>
+                  <li><strong>Anchor Network</strong>: Secure intent letters from 3 primary dealer groups.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="timeline-item" onclick="toggleTimeline(this)">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-phase">Phase 2 · Months 4–8</span>
+              <div class="timeline-title">
+                Infrastructure & Network Build
+                <i class="ti ti-chevron-down timeline-toggle-icon"></i>
+              </div>
+              <div class="timeline-content">
+                <p>Setup parts supply logisitics (3PL agreement), construct digital configurator, and train network engineers.</p>
+                <ul class="timeline-bullets">
+                  <li><strong>Complete UKTA</strong>: Secure official VCA certifications.</li>
+                  <li><strong>Franchise Approvals</strong>: Finalize contracts for 10 regional points.</li>
+                  <li><strong>Aftersales Setup</strong>: Connect 3PL parts network and warranty desk.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="timeline-item" onclick="toggleTimeline(this)">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-phase">Phase 3 · Months 9–12</span>
+              <div class="timeline-title">
+                Launch Execution & Scale
+                <i class="ti ti-chevron-down timeline-toggle-icon"></i>
+              </div>
+              <div class="timeline-content">
+                <p>Execute launch marketing, activate commercial fleet deliveries, and expand nationwide coverage.</p>
+                <ul class="timeline-bullets">
+                  <li><strong>Media Launch</strong>: Host press events for Shanhai T2 and Dashing.</li>
+                  <li><strong>Deliveries Begin</strong>: Hand over first 100 customer cars.</li>
+                  <li><strong>Fleet Push</strong>: Deploy first volume batch to logistics fleets.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Risk & Mitigation Matrix -->
+    <section id="risks" class="section">
+      <div class="container">
+        <div style="max-width: 700px; margin-bottom: 40px;">
+          <p class="eyebrow">Risk Analysis</p>
+          <h2>Execution Risk Assessment</h2>
+          <p class="lead">A look at market friction points and proposed mitigation strategies. Click cards to reveal concrete action items.</p>
+        </div>
+
+        <div class="risk-filters">
+          <button class="risk-filter-btn active" onclick="filterRisks('all', this)">All Risks</button>
+          <button class="risk-filter-btn" onclick="filterRisks('medium', this)">Medium Risks</button>
+          <button class="risk-filter-btn" onclick="filterRisks('low', this)">Low Risks</button>
+        </div>
+
+        <div class="risk-grid-container" id="riskGrid">
+          <!-- Risk 1 -->
+          <div class="risk-card" data-level="medium" onclick="toggleRisk(this)">
+            <div class="risk-card-header">
+              <span class="badge info">Medium Risk</span>
+              <i class="ti ti-alert-triangle" style="color: var(--accent-gold)"></i>
+            </div>
+            <div class="risk-card-title">UK Type Approval (UKTA) Delays</div>
+            <p class="risk-card-desc">Friction matching post-Brexit regulatory demands compared to standard EU approvals.</p>
+            <div class="risk-card-mitigation">
+              <strong>Mitigation Strategy:</strong> Engage dedicated UKTA consultants in Week 1. Utilize Jetour's existing Polish homologation base as a template to minimize time-to-market.
+            </div>
+            <div class="risk-expand-indicator">Mitigation <i class="ti ti-chevron-right"></i></div>
+          </div>
+
+          <!-- Risk 2 -->
+          <div class="risk-card" data-level="medium" onclick="toggleRisk(this)">
+            <div class="risk-card-header">
+              <span class="badge info">Medium Risk</span>
+              <i class="ti ti-users" style="color: var(--accent-gold)"></i>
+            </div>
+            <div class="risk-card-title">Consumer Brand Awareness</div>
+            <p class="risk-card-desc">Entering a busy market with low initial consumer footprint.</p>
+            <div class="risk-card-mitigation">
+              <strong>Mitigation Strategy:</strong> Position Jetour as the adventure alternative to MG or BYD, capturing a distinct rugged lifestyle niche instead of competing in general EV segments.
+            </div>
+            <div class="risk-expand-indicator">Mitigation <i class="ti ti-chevron-right"></i></div>
+          </div>
+
+          <!-- Risk 3 -->
+          <div class="risk-card" data-level="low" onclick="toggleRisk(this)">
+            <div class="risk-card-header">
+              <span class="badge success">Low Risk</span>
+              <i class="ti ti-building-store" style="color: var(--green)"></i>
+            </div>
+            <div class="risk-card-title">Dealer Network Reluctance</div>
+            <p class="risk-card-desc">Friction getting franchise commitments from regional groups.</p>
+            <div class="risk-card-mitigation">
+              <strong>Mitigation Strategy:</strong> Independent dealer groups are actively seeking new Chinese franchises (e.g., Omoda model). Early territory exclusivity offsets entry friction.
+            </div>
+            <div class="risk-expand-indicator">Mitigation <i class="ti ti-chevron-right"></i></div>
+          </div>
+
+          <!-- Risk 4 -->
+          <div class="risk-card" data-level="low" onclick="toggleRisk(this)">
+            <div class="risk-card-header">
+              <span class="badge success">Low Risk</span>
+              <i class="ti ti-receipt-tax" style="color: var(--green)"></i>
+            </div>
+            <div class="risk-card-title">Tariff Policy Changes</div>
+            <p class="risk-card-desc">Impact of potential trade tariffs targeting imported vehicles.</p>
+            <div class="risk-card-mitigation">
+              <strong>Mitigation Strategy:</strong> Focus heavily on ICE and Plug-in Hybrids (PHEVs) like the Shanhai T2, which bypasses electric-specific import tariff arguments.
+            </div>
+            <div class="risk-expand-indicator">Mitigation <i class="ti ti-chevron-right"></i></div>
+          </div>
+
+          <!-- Risk 5 -->
+          <div class="risk-card" data-level="medium" onclick="toggleRisk(this)">
+            <div class="risk-card-header">
+              <span class="badge info">Medium Risk</span>
+              <i class="ti ti-bolt" style="color: var(--accent-gold)"></i>
+            </div>
+            <div class="risk-card-title">Competitor Arrives First</div>
+            <p class="risk-card-desc">Another brand claiming first-mover rugged hybrid SUV status.</p>
+            <div class="risk-card-mitigation">
+              <strong>Mitigation Strategy:</strong> Speed is the primary mitigation. Sign LOI within 60 days to lock in exclusivity and capture dealer network mindshare before saturation.
+            </div>
+            <div class="risk-expand-indicator">Mitigation <i class="ti ti-chevron-right"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Phased Action Timeline next steps -->
+    <section id="next" class="section">
+      <div class="container grid-2">
+        <div>
+          <p class="eyebrow">Immediate Steps</p>
+          <h2>The Window Is Open</h2>
+          <p class="lead">Initial actions required to execute entry during the May 2026 window.</p>
+          
+          <div style="display:flex; flex-direction:column; gap:16px;">
+            <div class="card" style="padding: 20px 24px; border-left: 4px solid var(--accent-red);">
+              <h4 style="font-size: 16px; margin-bottom: 6px;">Week 1–2: Initial Contact</h4>
+              <p class="muted" style="font-size: 13.5px; margin-bottom: 0;">Introductory meeting with Jetour International's European division via the China-Britain Business Council (CBBC).</p>
+            </div>
+            <div class="card" style="padding: 20px 24px; border-left: 4px solid var(--accent-gold);">
+              <h4 style="font-size: 16px; margin-bottom: 6px;">Week 2–4: Exclusivity Terms</h4>
+              <p class="muted" style="font-size: 13.5px; margin-bottom: 0;">Align on Letter of Intent (LOI) terms, focusing on RHD allocation and UKTA cost-sharing framework.</p>
+            </div>
+            <div class="card" style="padding: 20px 24px;">
+              <h4 style="font-size: 16px; margin-bottom: 6px;">Month 2–3: Dealer & Entity Setup</h4>
+              <p class="muted" style="font-size: 13.5px; margin-bottom: 0;">Register UK distribution entity, finalize UKTA timeline, and approach anchor independent dealer groups.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Email Builder -->
+        <div class="email-builder" style="margin-top: 0;">
+          <h3 style="margin-bottom: 12px; font-size: 24px;">Outreach Email Customizer</h3>
+          <p class="muted" style="font-size: 13.5px; margin-bottom: 20px;">Customize Gasan's formal introductory email draft to Jetour International European Expansion HQ:</p>
+          
+          <div class="email-form">
+            <div class="form-group">
+              <label for="recipientName">Recipient Name</label>
+              <input type="text" id="recipientName" value="Director of European Operations" oninput="updateEmail()">
+            </div>
+            <div class="form-group">
+              <label for="carFocus">Primary Model Mentioned</label>
+              <select id="carFocus" onchange="updateEmail()">
+                <option value="Jetour Shanhai T2 & Dashing">Shanhai T2 & Dashing</option>
+                <option value="Jetour Shanhai T2 (Rugged Hybrid SUV)">Shanhai T2 (Rugged PHEV)</option>
+                <option value="Entire Jetour RHD SUV Portfolio">Full RHD SUV Portfolio</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="meetingWeek">Proposed Meeting Date</label>
+              <input type="text" id="meetingWeek" value="early June 2026" oninput="updateEmail()">
+            </div>
+          </div>
+
+          <div class="email-preview-container">
+            <div class="email-preview" id="emailBody">Drafting...</div>
+          </div>
+
+          <div class="email-actions">
+            <button class="btn secondary" onclick="copyEmail()"><i class="ti ti-copy"></i> Copy Email</button>
+            <a class="btn primary" id="mailtoBtn" href="#"><i class="ti ti-mail-forward"></i> Open Mail Client</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Red Callout Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="callout-box">
+          <h2>Start the UK Conversation Today</h2>
+          <p>The transition of Europe's right-hand-drive market is in motion. Position Jetour ahead of the curve with an execution-driven local partner.</p>
+          <a class="btn" style="background:#ffffff; color:#111111; font-weight:800; padding:0 36px;" href="mailto:eldarovgasan@gmail.com?subject=Jetour%20UK%20Market%20Entry%20Proposal">
+            <i class="ti ti-send"></i> Contact Gasan Eldarov
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-text">
+        <strong>JETOUR UK Market Entry Proposal</strong>
+        <p>Prepared in London, UK. Confidential presentation document for Chery Holding Group / Jetour International European Expansion Team. All rights reserved.</p>
+      </div>
+      <a class="footer-back-to-top" href="#top">Back to top <i class="ti ti-arrow-narrow-up"></i></a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toastBox">Email copied to clipboard!</div>
+
+  <!-- Interactive JavaScript Logic -->
+  <script>
+    // Theme Switcher Logic
+    const themeToggleBtn = document.getElementById('themeToggleBtn');
+    const themeToggleIcon = document.getElementById('themeToggleIcon');
+    const htmlEl = document.documentElement;
+
+    themeToggleBtn.addEventListener('click', () => {
+      const currentTheme = htmlEl.getAttribute('data-theme');
+      const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+      
+      htmlEl.setAttribute('data-theme', newTheme);
+      localStorage.setItem('theme', newTheme);
+      
+      // Update icon
+      if (newTheme === 'dark') {
+        themeToggleIcon.className = 'ti ti-sun';
+      } else {
+        themeToggleIcon.className = 'ti ti-moon';
+      }
+    });
+
+    // Check system preference or storage
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme) {
+      htmlEl.setAttribute('data-theme', savedTheme);
+      themeToggleIcon.className = savedTheme === 'dark' ? 'ti ti-sun' : 'ti ti-moon';
+    }
+
+    // Model Switcher Showcase Tabs
+    function switchModel(modelId, btnEl) {
+      // Remove active from all tabs
+      document.querySelectorAll('.showcase-tab').forEach(tab => tab.classList.remove('active'));
+      // Add active to clicked
+      btnEl.classList.add('active');
+      
+      // Hide all contents
+      document.querySelectorAll('.showcase-content').forEach(content => content.classList.remove('active'));
+      // Show targeted
+      document.getElementById('model-' + modelId).classList.add('active');
+    }
+
+    // Dynamic Commercial Calculator Logic
+    const unitSlider = document.getElementById('unitSlider');
+    const sliderValDisplay = document.getElementById('sliderValDisplay');
+    const wholesaleVal = document.getElementById('wholesaleVal');
+    const distMarginVal = document.getElementById('distMarginVal');
+    const dealerMarginVal = document.getElementById('dealerMarginVal');
+
+    unitSlider.addEventListener('input', () => {
+      const units = parseInt(unitSlider.value);
+      sliderValDisplay.textContent = units;
+      
+      // Calculations
+      const avgPrice = 30000;
+      const wholesalePrice = 27000; // 10% discount ex-factory wholesale
+      
+      const totalWholesale = units * wholesalePrice;
+      const distRevMin = units * avgPrice * 0.08;
+      const distRevMax = units * avgPrice * 0.12;
+      const dealerMargin = units * avgPrice * 0.04;
+      
+      // Update values in HTML
+      wholesaleVal.textContent = '£' + totalWholesale.toLocaleString();
+      distMarginVal.textContent = '£' + (distRevMin/1000000).toFixed(2) + 'M – £' + (distRevMax/1000000).toFixed(2) + 'M';
+      dealerMarginVal.textContent = '£' + dealerMargin.toLocaleString();
+    });
+
+    // Timeline Roadmap Accordion Toggle
+    function toggleTimeline(itemEl) {
+      const isActive = itemEl.classList.contains('active');
+      
+      // Close all timeline items
+      document.querySelectorAll('.timeline-item').forEach(item => item.classList.remove('active'));
+      
+      // Open clicked if it was not already open
+      if (!isActive) {
+        itemEl.classList.add('active');
+      }
+    }
+
+    // Risk Filter Matrix Logic
+    function filterRisks(level, btnEl) {
+      // Set active button
+      document.querySelectorAll('.risk-filter-btn').forEach(btn => btn.classList.remove('active'));
+      btnEl.classList.add('active');
+      
+      // Show/Hide cards
+      document.querySelectorAll('.risk-card').forEach(card => {
+        if (level === 'all' || card.getAttribute('data-level') === level) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    // Toggle mitigation content on risk card click
+    function toggleRisk(cardEl) {
+      cardEl.classList.toggle('expanded');
+      const indicator = cardEl.querySelector('.risk-expand-indicator');
+      if (cardEl.classList.contains('expanded')) {
+        indicator.innerHTML = 'Close <i class="ti ti-chevron-up"></i>';
+      } else {
+        indicator.innerHTML = 'Mitigation <i class="ti ti-chevron-right"></i>';
+      }
+    }
+
+    // Outreach Email Builder Real-Time Generation
+    function updateEmail() {
+      const name = document.getElementById('recipientName').value || 'Director of Operations';
+      const focus = document.getElementById('carFocus').value;
+      const date = document.getElementById('meetingWeek').value || 'early June 2026';
+      
+      const emailText = `Subject: Jetour UK Entry Proposal - Exclusive Distribution Partnership
+
+Dear ${name},
+
+I hope this message finds you well.
+
+I am writing to submit a formal market entry proposal for launching the Jetour brand in the United Kingdom under an exclusive independent distribution partnership structure. 
+
+The UK represents one of Europe's most valuable right-hand-drive opportunities, and is currently wide open for a rugged, hybrid-specialist SUV brand. Specifically, models such as the ${focus} fill an immediate gap in our market that established Chinese EV entrants have not claimed.
+
+As an active commercial vehicle fleet operator based in London, I possess the direct fleet channels and independent dealer relationships necessary to establish immediate, high-volume traction in Year 1. This model mirrors Jetour's successful distributor-led entry into Poland in late 2025.
+
+Our proposal represents a fully aligned, low-risk execution model for Jetour, where our returns depend entirely on import success.
+
+I would welcome a brief introductory call in ${date} to present this strategy to your European Expansion team and discuss aligning on a Letter of Intent (LOI).
+
+Looking forward to your response.
+
+Sincerely,
+
+Gasan Eldarov
+Founder & CEO, Sputnik Delivery Ltd / Jetour UK Import
+London, United Kingdom
+eldarovgasan@gmail.com | +44 7...`;
+
+      document.getElementById('emailBody').textContent = emailText;
+      
+      // Update Mailto Link
+      const mailtoSubject = encodeURIComponent("Jetour UK Entry Proposal - Exclusive Distribution Partnership");
+      const mailtoBody = encodeURIComponent(emailText);
+      document.getElementById('mailtoBtn').href = `mailto:eldarovgasan@gmail.com?subject=${mailtoSubject}&body=${mailtoBody}`;
+    }
+
+    // Copy to clipboard
+    function copyEmail() {
+      const emailText = document.getElementById('emailBody').textContent;
+      navigator.clipboard.writeText(emailText).then(() => {
+        showToast();
+      }).catch(err => {
+        console.error('Could not copy text: ', err);
+      });
+    }
+
+    function showToast() {
+      const toast = document.getElementById('toastBox');
+      toast.classList.add('show');
+      setTimeout(() => {
+        toast.classList.remove('show');
+      }, 2500);
+    }
+
+    // Initializations
+    updateEmail();
+  </script>
+</body>
+</html>
