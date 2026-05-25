@@ -1116,16 +1116,10 @@
     }
     
     .avatar-large {
-      width: 88px;
-      height: 88px;
-      border-radius: 8px;
-      background: linear-gradient(135deg, var(--accent-red) 0%, #1a0806 100%);
-      color: #ffffff;
-      font-family: 'Playfair Display', Georgia, serif;
-      font-size: 32px;
-      font-weight: 900;
-      display: grid;
-      place-items: center;
+      width: 120px;
+      height: 120px;
+      border-radius: 12px;
+      object-fit: cover;
       box-shadow: 0 10px 20px rgba(0,0,0,0.15);
     }
     
@@ -1187,104 +1181,7 @@
       text-underline-offset: 4px;
     }
 
-    /* Email Outreach Builder */
-    .email-builder {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 40px;
-      box-shadow: var(--shadow);
-      margin-top: 40px;
-    }
-    
-    .email-form {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 16px;
-      margin-bottom: 24px;
-    }
-    
-    .form-group {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-    
-    .form-group label {
-      font-size: 11px;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--text-muted);
-    }
-    
-    .form-group input, .form-group select {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 10px 14px;
-      border-radius: 6px;
-      outline: none;
-      font-family: inherit;
-      font-size: 13.5px;
-      transition: border-color 0.2s;
-    }
-    
-    .form-group input:focus, .form-group select:focus {
-      border-color: var(--text-muted);
-    }
-    
-    .email-preview-container {
-      position: relative;
-    }
-    
-    .email-preview {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 30px;
-      font-family: monospace;
-      font-size: 13px;
-      color: var(--text-muted);
-      white-space: pre-wrap;
-      max-height: 380px;
-      overflow-y: auto;
-      line-height: 1.6;
-    }
-    
-    .email-preview span.highlight {
-      color: var(--text);
-      font-weight: bold;
-    }
-    
-    .email-actions {
-      display: flex;
-      justify-content: flex-end;
-      gap: 12px;
-      margin-top: 20px;
-    }
 
-    .toast {
-      position: fixed;
-      bottom: 24px;
-      right: 24px;
-      background: var(--text);
-      color: var(--bg);
-      padding: 12px 24px;
-      border-radius: 6px;
-      font-weight: 700;
-      font-size: 13px;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
-      z-index: 1000;
-      transform: translateY(100px);
-      opacity: 0;
-      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-    }
-
-    .toast.show {
-      transform: translateY(0);
-      opacity: 1;
-    }
 
     /* Red Callout Box */
     .callout-box {
@@ -1781,7 +1678,7 @@
         </div>
 
         <div class="partner-profile">
-          <div class="avatar-large">GE</div>
+          <img src="images/gasan_eldarov.jpg" class="avatar-large" alt="Gasan Eldarov">
           <div class="partner-details">
             <h3>Gasan Eldarov</h3>
             <p class="partner-role">Founder & Operator · London, UK</p>
@@ -2052,11 +1949,13 @@
 
     <!-- Phased Action Timeline next steps -->
     <section id="next" class="section">
-      <div class="container grid-2">
-        <div>
-          <p class="eyebrow">Immediate Steps</p>
-          <h2>The Window Is Open</h2>
-          <p class="lead">Initial actions required to execute entry during the May 2026 window.</p>
+      <div class="container">
+        <div style="max-width: 800px; margin: 0 auto;">
+          <div style="text-align: center; margin-bottom: 40px;">
+            <p class="eyebrow" style="justify-content: center; margin-bottom: 16px;">Immediate Steps</p>
+            <h2>The Window Is Open</h2>
+            <p class="lead">Initial actions required to execute entry during the May 2026 window.</p>
+          </div>
           
           <div style="display:flex; flex-direction:column; gap:16px;">
             <div class="card" style="padding: 20px 24px; border-left: 4px solid var(--accent-red);">
@@ -2071,40 +1970,6 @@
               <h4 style="font-size: 16px; margin-bottom: 6px;">Month 2–3: Dealer & Entity Setup</h4>
               <p class="muted" style="font-size: 13.5px; margin-bottom: 0;">Register UK distribution entity, finalize UKTA timeline, and approach anchor independent dealer groups.</p>
             </div>
-          </div>
-        </div>
-
-        <!-- Interactive Email Builder -->
-        <div class="email-builder" style="margin-top: 0;">
-          <h3 style="margin-bottom: 12px; font-size: 24px;">Outreach Email Customizer</h3>
-          <p class="muted" style="font-size: 13.5px; margin-bottom: 20px;">Customize Gasan's formal introductory email draft to Jetour International European Expansion HQ:</p>
-          
-          <div class="email-form">
-            <div class="form-group">
-              <label for="recipientName">Recipient Name</label>
-              <input type="text" id="recipientName" value="Director of European Operations" oninput="updateEmail()">
-            </div>
-            <div class="form-group">
-              <label for="carFocus">Primary Model Mentioned</label>
-              <select id="carFocus" onchange="updateEmail()">
-                <option value="Jetour Shanhai T2 & Dashing">Shanhai T2 & Dashing</option>
-                <option value="Jetour Shanhai T2 (Rugged Hybrid SUV)">Shanhai T2 (Rugged PHEV)</option>
-                <option value="Entire Jetour RHD SUV Portfolio">Full RHD SUV Portfolio</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="meetingWeek">Proposed Meeting Date</label>
-              <input type="text" id="meetingWeek" value="early June 2026" oninput="updateEmail()">
-            </div>
-          </div>
-
-          <div class="email-preview-container">
-            <div class="email-preview" id="emailBody">Drafting...</div>
-          </div>
-
-          <div class="email-actions">
-            <button class="btn secondary" onclick="copyEmail()"><i class="ti ti-copy"></i> Copy Email</button>
-            <a class="btn primary" id="mailtoBtn" href="#"><i class="ti ti-mail-forward"></i> Open Mail Client</a>
           </div>
         </div>
       </div>
@@ -2135,8 +2000,6 @@
       <a class="footer-back-to-top" href="#top">Back to top <i class="ti ti-arrow-narrow-up"></i></a>
     </div>
   </footer>
-
-  <div class="toast" id="toastBox">Email copied to clipboard!</div>
 
   <!-- Interactive JavaScript Logic -->
   <script>
@@ -2246,65 +2109,7 @@
       }
     }
 
-    // Outreach Email Builder Real-Time Generation
-    function updateEmail() {
-      const name = document.getElementById('recipientName').value || 'Director of Operations';
-      const focus = document.getElementById('carFocus').value;
-      const date = document.getElementById('meetingWeek').value || 'early June 2026';
-      
-      const emailText = `Subject: Jetour UK Entry Proposal - Exclusive Distribution Partnership
 
-Dear ${name},
-
-I hope this message finds you well.
-
-I am writing to submit a formal market entry proposal for launching the Jetour brand in the United Kingdom under an exclusive independent distribution partnership structure. 
-
-The UK represents one of Europe's most valuable right-hand-drive opportunities, and is currently wide open for a rugged, hybrid-specialist SUV brand. Specifically, models such as the ${focus} fill an immediate gap in our market that established Chinese EV entrants have not claimed.
-
-As an active commercial vehicle fleet operator based in London, I possess the direct fleet channels and independent dealer relationships necessary to establish immediate, high-volume traction in Year 1. This model mirrors Jetour's successful distributor-led entry into Poland in late 2025.
-
-Our proposal represents a fully aligned, low-risk execution model for Jetour, where our returns depend entirely on import success.
-
-I would welcome a brief introductory call in ${date} to present this strategy to your European Expansion team and discuss aligning on a Letter of Intent (LOI).
-
-Looking forward to your response.
-
-Sincerely,
-
-Gasan Eldarov
-Founder & CEO, Sputnik Delivery Ltd / Jetour UK Import
-London, United Kingdom
-eldarovgasan@gmail.com | +44 7...`;
-
-      document.getElementById('emailBody').textContent = emailText;
-      
-      // Update Mailto Link
-      const mailtoSubject = encodeURIComponent("Jetour UK Entry Proposal - Exclusive Distribution Partnership");
-      const mailtoBody = encodeURIComponent(emailText);
-      document.getElementById('mailtoBtn').href = `mailto:eldarovgasan@gmail.com?subject=${mailtoSubject}&body=${mailtoBody}`;
-    }
-
-    // Copy to clipboard
-    function copyEmail() {
-      const emailText = document.getElementById('emailBody').textContent;
-      navigator.clipboard.writeText(emailText).then(() => {
-        showToast();
-      }).catch(err => {
-        console.error('Could not copy text: ', err);
-      });
-    }
-
-    function showToast() {
-      const toast = document.getElementById('toastBox');
-      toast.classList.add('show');
-      setTimeout(() => {
-        toast.classList.remove('show');
-      }, 2500);
-    }
-
-    // Initializations
-    updateEmail();
   </script>
 </body>
 </html>
